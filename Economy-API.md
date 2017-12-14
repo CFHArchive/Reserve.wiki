@@ -9,4 +9,4 @@ b) `softdepend: [Reserve] //This is if you don't necessarily need Reserve for yo
 Step 2: Call the API provider by the current Economy Provider:
 `EconomyAPI api = Reserve.instance().economy().get();`
 
-Now all you have to do is use the api variable to make your calls to the economy provider.
+Now all you have to do is use the api variable to make your calls to the economy provider. If you would like to reference what may be called you may find the interface [here](https://github.com/TheNewEconomy/Reserve/blob/master/src/net/tnemc/core/economy/EconomyAPI.java).
