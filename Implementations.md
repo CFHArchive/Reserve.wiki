@@ -3,7 +3,7 @@ _This includes a list of plugins that currently, or will in the future, implemen
 
 ## Economy
 ### Currently
-* TNE Recode
+* TNE(Beta 1)
 ### Future
 * Gringotts
 * EssentialsX
