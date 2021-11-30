@@ -46,6 +46,7 @@ Then you add the latest version into your dependencies category like so.
     // Reserve API
     compileOnly group:'net.tnemc', name: 'Reserve-API', version: '1.0.0-SNAPSHOT-1'
  }
+```
 
 # Implementing Reserve
 Now that you've set up your project to work with Reserve, it's time to choose the APIs that you wish to implement.
