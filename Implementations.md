@@ -4,8 +4,9 @@ _This includes a list of plugins that currently, or will in the future, implemen
 ## Economy
 ### Currently
 * TNE(Beta 1)
-### Future
 * Gringotts
+
+### Future
 * EssentialsX
 ### Possible
 * SimpleConomy2
